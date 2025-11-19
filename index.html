@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+
+    <!-- QR Code Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>QR Code Generator</h1>
+        <p class="subtitle">Enter text or URL to generate your QR code</p>
+        
+        <div class="input-group">
+            <label for="qr-input">Enter text or URL:</label>
+            <input type="text" id="qr-input" placeholder="https://example.com or any text" autofocus>
+            <div class="error-message" id="error-message">Please enter some text or a URL</div>
+        </div>
+        
+        <button class="generate-btn" id="generate-btn">Generate QR Code</button>
+        
+        <div class="qr-container" id="qr-container">
+            <div id="qr-code"></div>
+            <button class="download-btn" id="download-btn">Download QR Code</button>
+        </div>
+        
+        <div class="instructions">
+            <h3>How to use:</h3>
+            <ul>
+                <li>Type or paste any text or URL in the input field above</li>
+                <li>Click the "Generate QR Code" button</li>
+                <li>Your QR code will appear below</li>
+                <li>Click "Download QR Code" to save it as an image</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
